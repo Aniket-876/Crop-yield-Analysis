@@ -194,11 +194,6 @@ crop-prediction-analysis/
 └── images/
     └── visualizations.png
 ```
-
-## Author
-
-**Aniket Chaudhari**
-
 ## Project Type
 
 Exploratory Data Analysis | Data Analytics | Agriculture Analytics | Crop Yield Analysis
